@@ -1,0 +1,5 @@
+# Chrome/QA temp files
+images/qa/
+*.log
+Cache/
+Cookies

@@ -653,6 +653,17 @@
     }
 
     @media (max-width: 640px) {
+      .hero {
+        min-height: 100svh;
+        align-items: flex-start;
+        padding-top: calc(var(--header-height) + 7rem);
+      }
+
+      .hero::after {
+        inset: 8% 0 auto;
+        height: 320px;
+      }
+
       .hero-content {
         padding: 0 1rem;
       }
@@ -662,6 +673,16 @@
         margin-left: auto;
         margin-right: auto;
         font-size: clamp(2.05rem, 10vw, 2.55rem);
+        background: none;
+        -webkit-text-fill-color: #f2eee8;
+        color: #f2eee8;
+      }
+
+      .hero h1 .word {
+        display: inline;
+        opacity: 1;
+        transform: none;
+        animation: none;
       }
 
       .hero p {
